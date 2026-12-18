@@ -1,0 +1,20 @@
+<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DIMPage · ZIP 분할</title>
+<style>body{max-width:580px;margin:10vh auto;padding:24px;font:16px/1.7 system-ui;color:#243044}a,input{display:block;padding:14px;background:#eff2ff;border-radius:10px;margin:8px 0;color:#4233ae}a:visited{color:#47665a}</style>
+<h1>ZIP 파일 나누기</h1><p>파일은 이 브라우저에서만 처리합니다. 원본 ZIP을 선택하고 아래 링크를 각각 눌러 저장한 뒤, 모든 조각을 채팅에 첨부하세요. 원본은 그대로 유지됩니다.</p>
+<input type="file" accept=".zip" aria-label="원본 ZIP 선택"><p id="status" role="status"></p><div id="parts"></div>
+<script>
+const parts=document.querySelector('#parts'),size=30*1024*1024;
+document.querySelector('input').onchange=e=>{
+ for(const a of parts.children)URL.revokeObjectURL(a.href)
+ parts.replaceChildren()
+ const f=e.target.files[0];if(!f)return
+ document.querySelector('#status').textContent=f.size.toLocaleString()+' 바이트 · 총 '+Math.ceil(f.size/size)+'개'
+ for(let i=0;i<f.size;i+=size){
+ const a=document.createElement('a'),blob=f.slice(i,i+size)
+ a.download=f.name+'.'+String(1+i/size).padStart(3,'0')
+ a.href=URL.createObjectURL(blob)
+ a.textContent=a.download+' 저장 ('+blob.size.toLocaleString()+' 바이트)'
+ parts.append(a)
+ }
+}
+</script></html>

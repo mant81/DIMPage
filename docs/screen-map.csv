@@ -1,0 +1,81 @@
+﻿화면 ID,메뉴,화면명,목업 시작 경로,HTML
+login,계정,로그인,홈,html/login.html
+signup,계정,회원가입,홈,html/signup.html
+recover,계정,비밀번호 찾기,홈,html/recover.html
+logout,계정,로그아웃,홈,html/logout.html
+home,개인 업무,홈,홈,html/home.html
+search,개인 업무,검색,검색,html/search.html
+favorites,개인 업무,즐겨찾기,즐겨찾기,html/favorites.html
+notifications,개인 업무,알림,알림,html/notifications.html
+tasks,개인 업무,내 작업,내 작업,html/tasks.html
+calendar,개인 업무,캘린더,캘린더,html/calendar.html
+drafts,개인 업무,내 초안,내 초안,html/drafts.html
+projects,프로젝트,프로젝트 목록,프로젝트 목록,html/projects.html
+project-overview,프로젝트,개요,프로젝트,html/project-overview.html
+project-list,프로젝트,목록,프로젝트,html/project-list.html
+project-kanban,프로젝트,칸반,프로젝트,html/project-kanban.html
+project-timeline,프로젝트,타임라인,프로젝트,html/project-timeline.html
+project-calendar,프로젝트,캘린더,프로젝트,html/project-calendar.html
+project-backlog,프로젝트,백로그,프로젝트,html/project-backlog.html
+project-sprint,프로젝트,스프린트,프로젝트,html/project-sprint.html
+project-documents,프로젝트,문서,프로젝트,html/project-documents.html
+project-board,프로젝트,화이트보드,프로젝트,html/project-board.html
+project-report,프로젝트,리포트,프로젝트,html/project-report.html
+project-settings,프로젝트,설정,프로젝트,html/project-settings.html
+spaces,지식 공간,공간 목록,공간 목록,html/spaces.html
+space,지식 공간,제품팀,제품팀,html/space.html
+templates,지식 공간,템플릿,템플릿,html/templates.html
+blog,지식 공간,블로그,블로그,html/blog.html
+trash,지식 공간,휴지통,휴지통,html/trash.html
+permissions,지식 공간,구성원 및 권한,구성원 및 권한,html/permissions.html
+page,문서,문서 보기,0,html/page.html
+write,문서,새 페이지,0,html/write.html
+edit,문서,편집,0,html/edit.html
+history,문서,버전 기록,0,html/history.html
+share,문서,공유,0,html/share.html
+files,문서,첨부파일,0,html/files.html
+whiteboard,문서,우선순위 보드,0,html/whiteboard.html
+profile,사용자와 관리,프로필 설정,프로필 설정,html/profile.html
+people,사용자와 관리,구성원,구성원,html/people.html
+watch,사용자와 관리,구독,구독,html/watch.html
+admin,사용자와 관리,시스템 관리,시스템 관리,html/admin.html
+activity,사용자와 관리,활동 기록,활동 기록,html/activity.html
+project-create,프로젝트 목록 · 상세,프로젝트 만들기,프로젝트 만들기,html/project-create.html
+task-create,프로젝트 목록 · 상세,업무 만들기,업무 만들기,html/task-create.html
+task-detail,프로젝트 목록 · 상세,업무 상세,업무 상세,html/task-detail.html
+project-members,프로젝트 목록 · 상세,프로젝트 구성원,프로젝트 구성원,html/project-members.html
+space-create,공간 목록 · 상세,공간 만들기,공간 만들기,html/space-create.html
+personal-space,공간 목록 · 상세,개인 공간,개인 공간,html/personal-space.html
+space-info,공간 목록 · 상세,공간 기본 정보,공간 기본 정보,html/space-info.html
+space-members,공간 목록 · 상세,공간 구성원,공간 구성원,html/space-members.html
+space-files,공간 목록 · 상세,공간 파일,공간 파일,html/space-files.html
+space-board,공간 목록 · 상세,공간 보드,공간 보드,html/space-board.html
+comments,문서 메뉴 · 상세,문서 댓글,문서 댓글,html/comments.html
+page-permissions,문서 메뉴 · 상세,문서 권한,문서 권한,html/page-permissions.html
+move,문서 메뉴 · 상세,문서 이동,문서 이동,html/move.html
+copy,문서 메뉴 · 상세,문서 복사,문서 복사,html/copy.html
+archive,문서 메뉴 · 상세,문서 보관,문서 보관,html/archive.html
+archived,문서 메뉴 · 상세,보관함,보관함,html/archived.html
+delete,문서 메뉴 · 상세,문서 삭제,문서 삭제,html/delete.html
+export,문서 메뉴 · 상세,문서 내보내기,문서 내보내기,html/export.html
+compare,문서 메뉴 · 상세,버전 비교,버전 비교,html/compare.html
+restore,문서 메뉴 · 상세,버전 복원,버전 복원,html/restore.html
+people-search,구성원 · 상세,사용자 검색,사용자 검색,html/people-search.html
+user-detail,구성원 · 상세,사용자 프로필,사용자 프로필,html/user-detail.html
+following,구성원 · 상세,팔로잉,팔로잉,html/following.html
+followers,구성원 · 상세,팔로워,팔로워,html/followers.html
+password,프로필 설정 · 상세,비밀번호 변경,비밀번호 변경,html/password.html
+notification-settings,프로필 설정 · 상세,알림 설정,알림 설정,html/notification-settings.html
+my-activity,프로필 설정 · 상세,내 활동,내 활동,html/my-activity.html
+admin-users,시스템 관리 · 상세,사용자 관리,사용자 관리,html/admin-users.html
+admin-groups,시스템 관리 · 상세,그룹 관리,그룹 관리,html/admin-groups.html
+admin-permissions,시스템 관리 · 상세,전역 권한,전역 권한,html/admin-permissions.html
+admin-projects,시스템 관리 · 상세,프로젝트 관리,프로젝트 관리,html/admin-projects.html
+admin-spaces,시스템 관리 · 상세,공간 관리,공간 관리,html/admin-spaces.html
+admin-templates,시스템 관리 · 상세,템플릿 관리,템플릿 관리,html/admin-templates.html
+admin-security,시스템 관리 · 상세,보안 설정,보안 설정,html/admin-security.html
+admin-mail,시스템 관리 · 상세,메일 설정,메일 설정,html/admin-mail.html
+admin-index,시스템 관리 · 상세,검색 색인,검색 색인,html/admin-index.html
+admin-audit,시스템 관리 · 상세,감사 로그,감사 로그,html/admin-audit.html
+admin-backup,시스템 관리 · 상세,백업 및 복원,백업 및 복원,html/admin-backup.html
+admin-settings,시스템 관리 · 상세,시스템 환경 설정,시스템 환경 설정,html/admin-settings.html
